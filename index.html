@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Homehold Hub overview</title>
+<meta name="claude:search" content="A one-page overview of Homehold Hub, a digital passport that keeps the lifelong record of a home in Bulgaria: documents, warranties, repairs and maintenance. It explains the problem, how the product works, who it serves, how data is protected, the business model, the roadmap and what partners are asked for. Styled like an annual report cover, with an illustrated apartment block and an example passport card.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=Sofia+Sans+Condensed:wght@800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#120d0b);--ink:light-dark(#141414,#f3ece8);--mute:light-dark(#575250,#b9aea8);--acc:#ff4a1c;--line:light-dark(#e4e0dc,#2e2522);--alt:light-dark(#f5f3f0,#1a1310);--wall:light-dark(#ebe7e2,#2c2320);--side:light-dark(#cdc6bf,#1f1815);--win:light-dark(#2a2624,#43362f);--edge:light-dark(#fff,#5a4a42);--deep:light-dark(#141414,#000)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;margin:0}
+h1{font-size:clamp(38px,5.4vw,60px)}
+h2{font-size:clamp(30px,3.6vw,44px);margin-bottom:12px}
+h3{font-size:22px;margin-bottom:6px}
+p{margin:0 0 14px}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:auto}
+.lead{font-size:clamp(17px,1.6vw,20px);color:var(--mute);max-width:36em}
+.small{font-size:13px;color:var(--mute)}
+.scroll{overflow-x:auto;display:flex;gap:22px;white-space:nowrap;padding-block:14px;border-bottom:1px solid var(--line)}
+.scroll a{flex:none;text-decoration:none;font-weight:600;font-size:15px;padding-block:6px}
+.scroll a:hover,.scroll a:focus-visible{color:var(--acc)}
+a:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+html{scroll-padding-top:24px}
+
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hero .brand{font:800 22px "Sofia Sans Condensed",sans-serif;margin-bottom:28px;display:flex;align-items:center;gap:10px}
+.hero .brand i{width:14px;height:14px;background:var(--acc);display:inline-block}
+.hero h1{margin-bottom:20px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:26px;border-top:2px solid var(--ink);padding-top:16px}
+.facts b{display:block;font:800 26px/1.1 "Sofia Sans Condensed",sans-serif}
+.facts span{font-size:14px;color:var(--mute)}
+.pic{position:relative;min-height:420px}
+.pic svg{width:100%;height:auto;display:block;max-height:560px}
+.card{position:absolute;right:0;bottom:4%;width:min(300px,62%);background:var(--bg);border:2px solid var(--ink);padding:16px 18px;box-shadow:8px 8px 0 var(--acc)}
+.card h3{font-size:20px}
+.card ol{list-style:none;margin:10px 0 8px;padding:0}
+.card li{display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:8px;padding:7px 0;border-top:1px solid var(--line);font-size:14px;line-height:1.35}
+.card li b{font-weight:600}
+.card li span{color:var(--mute)}
+.card li.due b{color:var(--acc)}
+
+.alt{background:var(--alt)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px)}
+.contrast{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:8px}
+.contrast div{padding:20px;border:2px solid var(--ink)}
+.contrast div:last-child{background:var(--acc);border-color:var(--acc);color:#141414}
+.contrast q{font:800 26px/1.1 "Sofia Sans Condensed",sans-serif;display:block;margin-top:6px;quotes:none}
+
+.steps{list-style:none;padding:0;margin:24px 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;border-top:2px solid var(--ink)}
+.steps li{padding:16px 16px 4px 0}
+.steps li+li{padding-left:16px;border-left:1px solid var(--line)}
+.steps strong{display:block;font:800 20px/1.1 "Sofia Sans Condensed",sans-serif;margin-bottom:6px}
+.steps p{font-size:15px;color:var(--mute)}
+
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:20px}
+.grid3 p{color:var(--mute);font-size:15px}
+.grid3 .tag{font-size:13px;font-weight:600;color:var(--acc);margin-bottom:4px}
+
+.trust{list-style:none;padding:0;margin:18px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}
+.trust li{padding:14px 0;border-top:1px solid var(--line)}
+.trust b{display:block}
+
+.prices{margin-top:18px;border-top:2px solid var(--ink)}
+.prices div{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1.6fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.prices b{font:800 24px/1.1 "Sofia Sans Condensed",sans-serif}
+.prices span{color:var(--mute);font-size:15px}
+
+.road{list-style:none;padding:0;margin:20px 0 0}
+.road li{display:grid;grid-template-columns:9em minmax(0,1fr) minmax(0,1.1fr);gap:16px;padding:16px 0;border-top:1px solid var(--line);align-items:baseline}
+.road li:first-child{border-top:2px solid var(--ink)}
+.road .when{font-weight:600}
+.road h3{font-size:22px;margin:0}
+.road p{margin:0;color:var(--mute);font-size:15px}
+.road .now h3,.road .now .when{color:var(--acc)}
+
+.dark{background:var(--deep);color:#f3ece8}
+.dark .lead,.dark .small{color:#b9aea8}
+.built{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);margin-top:18px}
+.built ul{margin:0;padding:0;list-style:none}
+.built li{padding:10px 0;border-top:1px solid #3a3330}
+.built h3{color:var(--acc);font-size:20px}
+
+.ask{background:var(--acc);color:#141414}
+.ask .lead{color:#141414}
+.asks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:22px}
+.asks div{border-top:2px solid #141414;padding-top:12px}
+.asks p{font-size:15px}
+.vision{font:800 clamp(24px,2.8vw,34px)/1.15 "Sofia Sans Condensed",sans-serif;max-width:30em;margin-top:34px}
+
+@media(max-width:900px){
+ .hero,.two,.built{grid-template-columns:minmax(0,1fr)}
+ .pic{min-height:0}
+ .card{position:relative;width:auto;margin:-40px 8px 0 18%}
+ .steps{grid-template-columns:minmax(0,1fr)}
+ .steps li,.steps li+li{padding:14px 0;border-left:0;border-top:1px solid var(--line)}
+ .grid3,.asks{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .trust{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:600px){
+ .facts{grid-template-columns:minmax(0,1fr)}
+ .contrast,.grid3,.asks{grid-template-columns:minmax(0,1fr)}
+ .card{margin:-24px 0 0 8%}
+ .prices div{grid-template-columns:minmax(0,1fr) auto}
+ .prices span{grid-column:1/-1}
+ .road li{grid-template-columns:minmax(0,1fr);gap:4px}
+}
+</style>
+</head>
+<body>
+
+<header class="band" style="padding-bottom:0">
+ <div class="wrap hero">
+  <div>
+   <div class="brand"><i></i>Homehold Hub</div>
+   <h1>A lifelong digital record for every home in Bulgaria</h1>
+   <p class="lead">Homehold Hub gives each apartment and house a property passport: its documents, appliances, warranties, repairs and upkeep in one place. The owner keeps it, and the professionals who work on the home add to it.</p>
+   <div class="facts">
+    <div><b>1 property</b><span>One shared history, kept for the life of the home</span></div>
+    <div><b>3 ways in</b><span>Owners sign up, or a contractor or manager brings them</span></div>
+    <div><b>EU hosted</b><span>Data stays in the EU, shared only with the owner's consent</span></div>
+   </div>
+  </div>
+  <div class="pic">
+   <svg viewBox="0 0 440 460" role="img" aria-label="An apartment block with one apartment highlighted">
+    <polygon points="70,430 330,430 420,455 160,455" fill="var(--line)"/>
+    <polygon points="300,70 372,104 372,430 300,430" fill="var(--side)"/>
+    <rect x="60" y="70" width="240" height="360" fill="var(--wall)"/>
+    <rect x="60" y="70" width="240" height="4" fill="var(--edge)"/>
+    <polygon points="56,62 304,62 378,98 378,106 300,74 56,74" fill="var(--ink)"/>
+    <g fill="var(--win)">
+     <rect x="84" y="98" width="46" height="34"/><rect x="157" y="98" width="46" height="34"/><rect x="230" y="98" width="46" height="34"/>
+     <rect x="84" y="152" width="46" height="34"/><rect x="157" y="152" width="46" height="34"/><rect x="230" y="152" width="46" height="34"/>
+     <rect x="84" y="206" width="46" height="34"/><rect x="230" y="206" width="46" height="34"/>
+     <rect x="84" y="260" width="46" height="34"/><rect x="157" y="260" width="46" height="34"/><rect x="230" y="260" width="46" height="34"/>
+     <rect x="84" y="314" width="46" height="34"/><rect x="157" y="314" width="46" height="34"/><rect x="230" y="314" width="46" height="34"/>
+     <polygon points="314,110 358,131 358,158 314,138"/><polygon points="314,166 358,187 358,214 314,194"/>
+     <polygon points="314,222 358,243 358,270 314,250"/><polygon points="314,278 358,299 358,326 314,306"/>
+     <polygon points="314,334 358,355 358,382 314,362"/>
+    </g>
+    <g fill="var(--edge)" opacity=".5">
+     <rect x="84" y="98" width="46" height="3"/><rect x="157" y="98" width="46" height="3"/><rect x="230" y="98" width="46" height="3"/>
+     <rect x="84" y="152" width="46" height="3"/><rect x="157" y="152" width="46" height="3"/><rect x="230" y="152" width="46" height="3"/>
+    </g>
+    <rect x="150" y="199" width="60" height="48" fill="var(--acc)"/>
+    <rect x="157" y="206" width="46" height="34" fill="#ffd2c4"/>
+    <line x1="180" y1="206" x2="180" y2="240" stroke="var(--acc)" stroke-width="3"/>
+    <rect x="150" y="372" width="60" height="58" fill="var(--ink)"/>
+    <rect x="156" y="378" width="48" height="52" fill="var(--win)"/>
+    <path d="M14 430 C 14 380, 52 380, 52 430 Z" fill="var(--side)"/>
+    <rect x="31" y="410" width="4" height="22" fill="var(--ink)"/>
+   </svg>
+   <div class="card" aria-label="Example property passport">
+    <h3>Apartment 12 · passport</h3>
+    <ol>
+     <li><b>2019</b><span>Notary deed and floor plan stored</span></li>
+     <li><b>2023</b><span>Gas boiler replaced, €1,450, warranty to 2028</span></li>
+     <li><b>2025</b><span>Bathroom sealed by a partner contractor, invoice attached</span></li>
+     <li class="due"><b>Mar 2027</b><span>Yearly boiler service due: reminder sent</span></li>
+    </ol>
+    <div class="small">Example passport, for illustration</div>
+   </div>
+  </div>
+ </div>
+ <nav class="wrap scroll" aria-label="Sections" style="margin-top:36px">
+  <a href="#problem">The problem</a><a href="#how">How it works</a><a href="#who">Who it serves</a><a href="#trust">Trust</a><a href="#model">Business model</a><a href="#roadmap">Roadmap</a><a href="#now">Where we are</a><a href="#partners">Partners</a>
+ </nav>
+</header>
+
+<section class="band" id="problem">
+ <div class="wrap two">
+  <div>
+   <h2>A home's history is scattered and gets lost</h2>
+   <p>Deeds, floor plans, invoices and warranty cards sit in drawers and inboxes. Nobody remembers when the boiler was last serviced or who fixed the roof. When a home is sold, rented or repaired, that history is gone, and every repair starts from zero.</p>
+   <p>The Bulgarian platforms we have looked at help people find a contractor, or run a building's fees and votes. We have not found one that keeps the record of the home itself.</p>
+  </div>
+  <div class="contrast">
+   <div><span class="small">Today's platforms answer</span><q>“Find me a contractor.”</q></div>
+   <div><span>Homehold Hub answers</span><q>“Help me own, maintain and improve my home.”</q></div>
+  </div>
+ </div>
+</section>
+
+<section class="band alt" id="how">
+ <div class="wrap">
+  <h2>The passport fills itself as the home is lived in</h2>
+  <p class="lead">Owners add what they have once. After that, the work done on the home keeps the passport up to date.</p>
+  <ol class="steps">
+   <li><strong>Add the home</strong><p>Create a passport for an apartment or house, and upload deeds, plans and certificates from the phone.</p></li>
+   <li><strong>Snap a document</strong><p>Photograph an invoice, warranty card or appliance label. The assistant reads it and proposes the details for the owner to confirm.</p></li>
+   <li><strong>Get reminders</strong><p>Maintenance tasks and warranty expiry dates turn into reminders, before something breaks.</p></li>
+   <li><strong>Professionals add jobs</strong><p>With the owner's permission, a contractor records the work, cost, photos and warranty straight into the passport.</p></li>
+   <li><strong>Share when needed</strong><p>Send a time-limited, read-only link or a PDF to a buyer, tenant, insurer or repairer, and see who viewed it.</p></li>
+  </ol>
+ </div>
+</section>
+
+<section class="band" id="who">
+ <div class="wrap">
+  <h2>One product, with a reason for each side to stay</h2>
+  <div class="grid3">
+   <div><div class="tag">Homeowners and landlords</div><h3>Their property's history</h3><p>Every document, warranty and repair in one place, with reminders and yearly costs. Landlords keep several properties and tenants' reports together.</p></div>
+   <div><div class="tag">Contractors</div><h3>A record of their work</h3><p>Jobs recorded in minutes, with warranties issued under their name. Later, full business software: quotes, scheduling and invoices.</p></div>
+   <div><div class="tag">Property managers</div><h3>Repairs that run themselves</h3><p>A portfolio of homes, issues reported with photos, quotes approved by the owner, and the passport updated when the job is done.</p></div>
+  </div>
+  <p class="small" style="margin-top:22px">Later: building associations, insurers, developers handing over new buildings, and banks, all with access the owner grants.</p>
+ </div>
+</section>
+
+<section class="band alt" id="trust">
+ <div class="wrap">
+  <h2>The owner decides who sees what, and for how long</h2>
+  <ul class="trust">
+   <li><b>Hosted in the EU</b>The app, database and files run in Frankfurt, Germany.</li>
+   <li><b>Access by consent</b>Professionals see a passport only through a grant the owner gives, with a scope and an end date, and can revoke at any time.</li>
+   <li><b>Sensitive documents protected</b>Deeds and ID copies are never sent to the AI assistant unless the owner chooses to, document by document. Photo location data is removed on upload.</li>
+   <li><b>The owner's data stays theirs</b>Owners can export everything or delete their account. Partners see property data only with the owner's time-limited consent.</li>
+  </ul>
+ </div>
+</section>
+
+<section class="band" id="model">
+ <div class="wrap two">
+  <div>
+   <h2>Recurring subscriptions, not sold leads</h2>
+   <p>The passport is free for homeowners while we learn. Revenue comes from the people who run homes for a living: landlords, contractors, managers and buildings. Later, it also comes from payments and from partners who use property data with the owner's consent.</p>
+   <p class="small">All prices are per month and are hypotheses to test, not validated willingness to pay.</p>
+  </div>
+  <div class="prices">
+   <div><b>Homeowners</b><b>Free</b><span>Core passport; a "Plus" tier tested at €2.99–4.99</span></div>
+   <div><b>Landlords</b><b>€7.99–14.99</b><span>Several properties, tenants' issues and expenses</span></div>
+   <div><b>Contractors</b><b>€29–79</b><span>Business software built on the job record</span></div>
+   <div><b>Buildings</b><b>€25–149</b><span>Building associations: budgets, repairs, documents</span></div>
+   <div><b>Property managers</b><b>€49–499</b><span>By portfolio size</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="band alt" id="roadmap">
+ <div class="wrap">
+  <h2>Start with the passport, then grow outward</h2>
+  <p class="lead">Each phase starts only when the one before it meets its targets.</p>
+  <ol class="road">
+   <li class="now"><span class="when">Nov 2026 – Apr 2027</span><h3>Property passport</h3><p>Three releases: homeowners on their own, then with a contractor, then a property manager pilot. Goal: 50 beta homes, then 300, then 1,000.</p></li>
+   <li><span class="when">May – Oct 2027</span><h3>Contractor software</h3><p>Customer list, scheduling, quotes and invoices, built on the job record.</p></li>
+   <li><span class="when">2028</span><h3>Marketplace</h3><p>Booking inspections, verified reviews, digital quotes and online payment.</p></li>
+   <li><span class="when">2029</span><h3>Buildings</h3><p>Building associations: budgets, repair funds and votes, after a legal review.</p></li>
+   <li><span class="when">2030 – 2031</span><h3>Enterprise</h3><p>Insurers, developers and banks, through owner-approved access.</p></li>
+  </ol>
+  <p class="small" style="margin-top:14px">Dates are targets and move with each phase's results.</p>
+ </div>
+</section>
+
+<section class="band dark" id="now">
+ <div class="wrap">
+  <h2>Where we are: December 2026</h2>
+  <p class="lead">The passport core is built and running on a test site in the EU. Next come reminders, the document assistant and sharing, then the first invited homeowners.</p>
+  <div class="built">
+   <div><h3>Built</h3><ul>
+    <li>Properties, document vault and phone upload</li>
+    <li>Appliances, warranties and a repair log with costs</li>
+    <li>A timeline of the home and a completeness score</li>
+    <li>Sign-in with a code sent by email, no password</li>
+    <li>Bulgarian and English</li>
+   </ul></div>
+   <div><h3>Next</h3><ul>
+    <li>Maintenance tasks and reminders by email and phone</li>
+    <li>The assistant that reads invoices and warranty cards</li>
+    <li>Share links, PDF export, data export and account deletion</li>
+    <li>First invited homeowners, from early 2027</li>
+   </ul></div>
+  </div>
+ </div>
+</section>
+
+<section class="band ask" id="partners">
+ <div class="wrap">
+  <h2>What we are looking for</h2>
+  <p class="lead">Partners for the first releases, to test the passport with real homes and real work.</p>
+  <div class="asks">
+   <div><h3>Homeowners and landlords</h3><p>The first 50 homes for the beta, and an hour of feedback.</p></div>
+   <div><h3>Contractors</h3><p>Plumbers, electricians, HVAC and repair firms who record their jobs in their customers' passports.</p></div>
+   <div><h3>Property managers</h3><p>One or two managers to run real maintenance requests through the pilot.</p></div>
+   <div><h3>Developers</h3><p>A new building handed over with a ready passport for every apartment.</p></div>
+  </div>
+  <p class="vision">Our aim: trusted digital infrastructure for every home in Bulgaria, from the first repair to its lifetime history.</p>
+ </div>
+</section>
+
+</body>
+</html>
